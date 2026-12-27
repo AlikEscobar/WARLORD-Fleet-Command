@@ -1,12 +1,22 @@
 # WARLORD Fleet Command
 
-**Star Citizen fleet coordination for Windows and Linux** · 0.35.0 · Desktop test build
+**Star Citizen fleet coordination for Windows and Linux** · 0.36.0 · Desktop test build
+
+**[Download for Windows x64 (41.5 MB)](https://github.com/AlikEscobar/WARLORD-Fleet-Command/releases/download/v0.36.0/WARLORD-0.36.0-Win64.zip)** · [Release notes](https://github.com/AlikEscobar/WARLORD-Fleet-Command/releases/tag/v0.36.0) · [Source archive](WARLORD-0.36.0-Source.zip) · [SHA-256](SHA256SUMS.txt)
+
+Close older builds and back up `%LOCALAPPDATA%\WARLORD-Test-033` if it exists. Extract the entire Windows ZIP into a new folder, then open `WARLORD.exe`. This beta is unsigned. Check for **v0.36.0** on the start page. The launcher's title bar still reads 0.35.0.
 
 Plan a crew, give timed orders and follow acknowledgments from your HUD. WARLORD connects a private fleet of up to 50 players directly. There is no WARLORD account or central server. One player must provide a reachable network address. Start with two trusted players in training mode.
 
 ### Solo and fleet test
 
 Start with the included German quick guide. Choose Solo for Escobarium 1.5 RC1, the itinerary, and the optional mining views. Choose Create fleet or Join fleet for multiplayer. The built-in calculator estimates mining yield and lets you add the result to your itinerary. This version reuses WARLORD-Test-033. Back it up first. If absent, the app imports supported local data from 0.32. It leaves the old profile, HUD access link and credentials alone. Choose Solo → Ores to use the mining calculator. The guide supports correction, reset, visit tracking and JSON import/export. The distributed binary targets Windows x64.
+
+### Escobarium globe
+
+Solo opens in **3D** by default. Drag to rotate and scroll to zoom. Select the globe icon to bring the whole planet back into view. Choose **2D** to return to the flat map. Both views use your existing locations, calibration and flight history. The flight tracks layer also links adjacent unfinished itinerary stops on the same globe with a dashed cyan line. With a valid fix, the globe shows the route toward your selected destination along the surface. The line gives a bearing reference. Check your altitude and terrain in the game.
+
+The globe uses 26 local relief maps. ArcCorp, Crusader and Pyro V use illustrative surfaces. The lighting is for legibility and does not predict daylight at a landing site. The bundled Windows launcher still shows 0.35.0 in its title bar. Verify **v0.36.0** on the start page.
 
 ### Guided flight and command views
 
@@ -58,7 +68,7 @@ The planner, telemetry interface, team and member views and Panorama HUD use loc
 
 ## Telemetry
 
-In live mode, type your public Star Citizen handle when creating or joining the fleet. WARLORD checks it against the current game sample on your computer. The name you enter is visible to the fleet. If the game has no character name in its main menu, enter the game world. Training assigns a temporary name. The Windows build can save a verified passphrase with Windows Credential Manager if you choose. Linux keeps it in memory only. Do not send your passphrase to anybody.
+In live mode, enter or paste your public Star Citizen handle once. WARLORD checks it against the current game sample on your computer. The name you enter is visible to the fleet. WARLORD saves your entry on this device after creation or admission. Subsequent sessions skip the name field only on an exact match. Use **Forget saved name** on the fleet entry screen to erase the local copy. If the game has no character name in its main menu, enter the game world. Training assigns a temporary name. The Windows build can save a verified passphrase with Windows Credential Manager if you choose. Linux keeps it in memory only. Do not send your passphrase to anybody.
 
 ### Crew vitals
 
@@ -71,7 +81,7 @@ The first contact needs a numeric IP address that your teammates can reach. No v
 ## First flight
 
 1. Launch the matching desktop package as described above. Select a language using the flag. The local check only confirms that WARLORD can bind the address and port on this PC. If your friend cannot connect, read the specific join status before changing network settings.
-2. For a first connectivity test, everyone should select **Training without game telemetry**. Live mode requires local Game Telemetry. In Star Citizen choose Options → Comms, FOIP, VR & Head Tracking. Set **Local Services Access** to **Local Only** and **Game Telemetry** to **Yes**. Paste the current Game Telemetry Passphrase into WARLORD on your own PC and click Connect or press Enter. Wait for live telemetry, then enter your handle yourself before creating or joining a fleet. If needed, use Diagnostics → Copy status. Never send anyone your passphrase. See the [RSI telemetry guide](https://developers.robertsspaceindustries.com/sc/sdk/5.0.0/telemetry/). Use the same mode for the entire fleet.
+2. For a first connectivity test, everyone should select **Training without game telemetry**. Live mode requires local Game Telemetry. In Star Citizen choose Options → Comms, FOIP, VR & Head Tracking. Set **Local Services Access** to **Local Only** and **Game Telemetry** to **Yes**. Paste the current Game Telemetry Passphrase into WARLORD on your own PC and click Connect or press Enter. Wait for live telemetry and enter your handle if prompted. If needed, use Diagnostics → Copy status. Never send anyone your passphrase. See the [RSI telemetry guide](https://developers.robertsspaceindustries.com/sc/sdk/5.0.0/telemetry/). Use the same mode for the entire fleet.
 3. One person selects **Create fleet**, supplies an operation name and a reachable address with port. Suggested addresses are local interface candidates, not an external connectivity test. Choose **Invite → Copy** and privately send the complete WL26 invitation. Generate a different one for each player. They expire after 15 minutes.
 4. Other players select **Join fleet**, paste the invitation, and wait. Compare the 12-character ID over a trusted voice channel. FleetCom approves each request. The first five admissions including the founder determine the voting group. Choose them carefully.
 5. Creating the fleet opens the planner for FleetCom. Set a flagship from the ship catalog, load a template or drag a hull from the resource pool. Each escort is a ship with its own crew. Attach teams via the plus sign on the ship, drag their handles to reorder them and assign vehicles. Saved fleet templates contain groups, ships, vehicles and vacancies. A previous WARLORD template can be imported as JSON. Names added directly to the planning canvas are placeholders. They do not grant command rights or receive messages.
@@ -87,7 +97,7 @@ If FleetCom loses connectivity for 30 seconds, the designated deputy may request
 
 ## Source checkout
 
-The source archive contains both platform launchers for development. It excludes portable binaries, Python and wheels. See [BUILD.md](BUILD.md) for the Tauri build. To run just the worker with its development browser interface, use `python main.py` from the source directory. Use CPython 3.10–3.14 with TLS 1.3 and OpenSSL 3 or 1.1.1. For game telemetry install [requirements.txt](requirements.txt) into a private virtual environment.
+Extract `WARLORD-0.36.0-Source.zip` first. The source archive contains both platform launchers for development. It excludes portable binaries, Python and wheels. See [BUILD.md](BUILD.md) for the Tauri build. To run just the worker with its development browser interface, use `python main.py` from the source directory. Use CPython 3.10–3.14 with TLS 1.3 and OpenSSL 3 or 1.1.1. For game telemetry install [requirements.txt](requirements.txt) into a private virtual environment.
 
 ## Repository contents
 
@@ -102,6 +112,6 @@ For catalog background, see the [RSI Ship Matrix](https://robertsspaceindustries
 
 ## Feedback and rights
 
-Use [GitHub Issues](https://github.com/AlikEscobar/WARLORD-International/issues) for reproducible problems or suggestions. Include the build, operating system, language, steps and expected result. Never post credentials, invitation codes, private URLs, network addresses or player details. For private matters follow [the reporting instructions](SECURITY.md#report-a-problem).
+Use [GitHub Issues](https://github.com/AlikEscobar/WARLORD-Fleet-Command/issues) for reproducible problems or suggestions. Include the build, operating system, language, steps and expected result. Never post credentials, invitation codes, private URLs, network addresses or player details. For private matters follow [the reporting instructions](SECURITY.md#report-a-problem).
 
 The generated telemetry bindings are covered by [RSI-LICENSE.txt](RSI-LICENSE.txt). The adapter, operation interface, session protocol, overlay and launchers are WARLORD integrations. Each bundled dependency retains its own [terms](THIRD_PARTY.md). Publishing the source for inspection does not grant a separate open-source license for WARLORD.

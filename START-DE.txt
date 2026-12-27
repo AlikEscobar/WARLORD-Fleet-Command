@@ -1,0 +1,205 @@
+﻿WARLORD 0.36.0  |  Test mit deiner Gilde  |  27.12.2026
+
+Zum Verbinden mit Star Citizen direkt zu Abschnitt 5 gehen.
+Für den ersten Flottentest zu zweit geht auch der Übungsmodus ohne Spiel.
+Alle brauchen Version 0.36.0. Keine alten Codes oder Serverdateien verwenden. Nur vertraute Mitspieler einladen.
+Befehle sind innerhalb der Flotte einsehbar. Persönliche Meldungen erscheinen
+bei der eigenen Gruppe oder Schiffsbesatzung. Verbindungsrechner können
+die Meldungen weiterleiten. Vermeide vertrauliche Angaben.
+Die Passphrase und die Telemetrie bleiben auf deinem PC. Abschnitt 4
+erklärt, wie sich die Vitalanzeigen im Training testen lassen.
+
+Sprache wählen
+
+Beim ersten Start wird die Systemsprache berücksichtigt. Eine bereits gespeicherte Auswahl
+bleibt erhalten. Über die Flagge oben kannst du die Sprache jederzeit wechseln.
+Auf kleinen Bildschirmen innerhalb der Liste scrollen. Jeder Spieler sieht
+vorgegebene Befehle und Meldungen in seiner Sprache. Eigene Texte, Spieler-
+und Gruppennamen bleiben so erhalten, wie sie eingegeben wurden.
+
+Start, Flotte, Solo und Mining bieten dieselben zehn Sprachen. Wähle
+„05 Hybrid“ (dunkel) oder „06 Polar“ (hell). Über das Lautsprechersymbol
+wählst du die Stimme an der jeweiligen Flagge. Victoria spricht Englisch
+(Standard), Lena Deutsch und Светлана Russisch. Die Menüsprache bleibt
+dabei gleich. Über „Navigation“ kannst du die Reiseansagen separat
+ein- oder ausschalten. Stimme und Effekte lassen sich getrennt regeln.
+Du kannst auch einzelne Meldungsarten abschalten.
+
+1. Alle starten
+
+Schließe alle älteren Versionen. Die Versionen 0.33 bis 0.36 nutzen
+dasselbe lokale Profil unter %LOCALAPPDATA%\WARLORD-Test-033. Falls der
+Ordner vorhanden ist, sichere vor dem Start eine Kopie an einem anderen Ort.
+Entpacke das ZIP vollständig in einen neuen Ordner.
+Windows x64 → WARLORD.exe doppelt anklicken. WebView2 muss installiert sein.
+Die Testversion ist für Windows x64 gepackt. Hinweise zum eigenen Linux-Build
+stehen in BUILD.md.
+Die alte Version 0.26.3 vorher in ihrem schwarzen Fenster mit Strg+C beenden.
+Für den ersten Test „Übung ohne Spieltelemetrie“ auf beiden PCs auswählen.
+Die lokale Portprüfung zeigt nur, ob WARLORD die Adresse hier verwenden kann.
+Der Beitritt von einem zweiten Netz prüft den tatsächlichen Internetweg.
+
+2. Genau ein Spieler gründet die Flotte
+
+„Flotte gründen“ wählen, Einsatz benennen und die erreichbare IP mit Port eintragen.
+Im selben Heimnetz die LAN-Adresse des Kontakt-PCs verwenden. Für das Internet
+die öffentliche Adresse am Router nachsehen. Die vorgeschlagene Adresse kann
+eine private LAN-Adresse sein und ist dann für Freunde im Internet ungeeignet.
+
+Beispiel für das Format einer IPv4-Adresse mit Port        192.168.1.25:47839
+Beispiel für das Format einer IPv6-Adresse mit Port        [2001:db8::25]:47839
+Beispiele durch deine eigene Adresse ersetzen.
+
+Für IPv4 muss der Kontakt-PC über TCP 47839 erreichbar sein. Bei einem Router
+ggf. genau diesen TCP-Port auf denselben Port des PCs weiterleiten. Bei IPv6
+die globale Adresse des PCs nutzen und nur den Flottenport gezielt freigeben.
+Lokale Web- und Spielports bleiben privat. Keine Firewall abschalten.
+Gäste brauchen keine Portfreigabe. Bei Provider-NAT ohne eingehenden Weg sollte
+ein anderer erreichbarer Spieler gründen. Alte Freigaben für 47831 und 47833
+werden von WARLORD nicht gebraucht.
+
+3. Einladen und zulassen
+
+FleetCom öffnet „Einladen“ und klickt auf „Kopieren“. Den gesamten WL26-Text
+privat genau einem Spieler schicken. Für jeden weiteren Spieler eine neue
+Einladung erzeugen. Sie gilt 15 Minuten und enthält die Kontaktadressen.
+Gast wählt „Flotte beitreten“, fügt den Text ein und tritt bei.
+Vor der Zulassung die angezeigte Geräte-ID im Sprachchat vergleichen.
+FleetCom schließt das Einladungsfenster. Links unter „Bewerbungen“ auf den
+Spieler klicken und nach dem ID-Vergleich aufnehmen. Der Spieler erscheint
+oben im Personalpool. Ein im Plan angelegter Name ist ein Platzhalter.
+Auch bei gleichem Namen bekommt ein Gast erst nach der Zuweisung seine Rolle.
+
+4. Flottenleitung und Panorama testen
+
+Wähle dein Flaggschiff. Alternativ kannst du ein Schiff aus den Ressourcen
+in die Mitte ziehen. FleetCom erhält automatisch die Brücke. Unter „Vorlagen“
+kannst du eine vorbereitete Flotte laden oder eine alte JSON-Vorlage importieren.
+„Als Vorlage speichern“ sichert Gruppen, Technik und Arbeitsplätze ohne Spieler.
+
+Im Katalog kannst du ein eigenes Foto je Modell hinterlegen. Es bleibt lokal.
+Alle 319 Einträge haben ein lokales RSI-Bild, 57 davon ein gekennzeichnetes
+Referenzbild. Die Genehmigung für eine Weitergabe steht noch aus.
+„Begleitschiff“ legt ein weiteres Schiff mit eigener Besatzung an.
+Die frühere Grenze von sechs Begleitschiffen entfällt. Über das
+Plus am Schiff fügst du eine untergeordnete Gruppe hinzu. Ziehe eine Gruppe
+am Griff zwischen zwei Zeilen oder auf den Kopf eines anderen Schiffs.
+Spieler, Schiffe und Fahrzeuge kommen aus dem Pool links. Ziehe Spieler auf
+eine Gruppe oder ein Schiff und wähle den Arbeitsplatz. Ein Klick geht auch.
+
+Bei „Gruppenleitung“ stehen Besatzung und Vitalwerte links. Rechts wählst
+du Empfänger und Frist. Die Schnellbefehle und das Verhalten bleiben beim
+Scrollen in der Besatzungsliste sichtbar. Ein Klick auf das Schiffsbild
+oben öffnet die große Vorschau.
+Bei „Mitglied“ bestätigst du Befehle links und sendest Meldungen rechts
+aus deinem eigenen Profil. Bei kleinen Fenstern kannst du die Bereiche
+einzeln scrollen.
+
+Test zu zweit auf der Idris-M
+1. Ziehe deinen Mitspieler auf die Idris-M und weise ihm „Techniker“ zu.
+2. Trage am oberen Rand das Flottenziel ein. Öffne den „Gruppenauftrag“
+   der Idris-M und gib einen zweiten Auftrag an die Crew.
+3. In „Gruppenleitung“ die Idris-M und den Techniker wählen. Frist 30 Sekunden
+   setzen und einen persönlichen Befehl senden.
+   Bei „Feindkontakt“ wählst du am Boden Himmelsrichtung oder Uhrposition
+   und danach die Entfernung. 12 Uhr ist die Vorstoßrichtung deiner Gruppe.
+   An Bord reicht die Richtung relativ zum Schiff. Die letzte Wahl sendet sofort.
+4. Der Techniker bestätigt unter „Mitglied“ und meldet „AFK“ für zehn Minuten,
+   dann „Munition knapp“. Im HUD bleiben die Meldung und der Timer sichtbar.
+5. Über HUD → Einsatz siehst du die aktuelle Gruppe. Demo zeigt Beispieldaten.
+   Unter Windows das separate HUD einschalten. Monitor, Größe, Deckkraft und
+   X/Y werden lokal gespeichert. Unter Linux die Ansicht im App-Fenster verwenden.
+   Ein externes Fenster kann im exklusiven Vollbild verdeckt werden.
+
+Bei „Mitglied“ kannst du eine Verwundung oder den Bedarf an einem
+Sanitäter melden. Die gewählte Stimme meldet einen bestätigten Todesfall
+und kann auch die lokale Spielernummer ansagen. Alle eigenen Livewerte bleiben
+auf deinem Rechner. In der Übung kannst du unter „Gruppenleitung“ oder
+„Mitglied“ die Simulation aktivieren und anhalten. Nur in der Übung
+teilt WARLORD automatisch simulierte Werte mit der gesamten Flotte.
+Nach acht Sekunden ohne Aktualisierung verfallen sie.
+
+5. Star Citizen verbinden
+
+1. Star Citizen öffnen. Unter Options → Comms, FOIP, VR & Head Tracking
+   die beiden Einstellungen einzeln prüfen.
+   Local Services Access → Local Only
+   Game Telemetry → Yes
+2. Die aktuelle Game Telemetry Passphrase im Spiel kopieren. In WARLORD
+   auf der Startseite oder unter „Mein Bereich“ einfügen. Wenn gewünscht
+   „In Windows speichern und beim Start verbinden“ aktivieren. Dann
+   „Verbinden“ anklicken oder Enter drücken.
+3. Sobald „Live“ erscheint, kommen Spieldaten an. Im Spielmenü kann der
+   Spielername noch fehlen. In die Spielwelt gehen und auf den Namen warten.
+   Gib deinen öffentlichen Spielnamen einmal exakt ein oder füge ihn ein.
+   Die Flotte sieht deinen eingegebenen Namen. WARLORD prüft ihn lokal anhand
+   der Telemetrie und speichert ihn nach dem Gründen oder dem bestätigten
+   Beitritt auf diesem PC. Stimmt der Name beim nächsten Mal überein,
+   entfällt die Eingabe. „Gespeicherten Namen löschen“ entfernt die lokale
+   Kopie. Im Training erhältst du weiterhin einen temporären Namen.
+
+Nur nach erfolgreichem Empfang und mit deinem Haken speichert WARLORD die
+Passphrase in der Windows-Anmeldeinformationsverwaltung. „Spiel trennen“
+stoppt den Empfang. „Löschen“ entfernt den gespeicherten Code. Unter Linux
+gilt die Passphrase nur bis zum Beenden. Sie gehört weder in den Chat noch
+in den Einladungscode.
+
+Wenn es hakt, auf „Diagnose“ gehen. „Status kopieren“ enthält weder Namen
+noch Passphrase. Nur diesen Status weitergeben.
+NO_SERVICE / UNAVAILABLE → Spiel und die beiden Einstellungen prüfen.
+UNAUTHENTICATED → Aktuellen Code neu kopieren und verbinden.
+NO_FRAMES / STREAM_ENDED → Der Empfang wird automatisch neu gestartet.
+GRPC_IMPORT / PROTOBUF_IMPORT → ZIP vollständig in neuen Ordner entpacken.
+Für die Spieltelemetrie keine Ports am Router freigeben.
+
+Globus in Escobarium
+
+Die Solo-Navigation startet beim ersten Öffnen in 3D. Ziehe mit der
+linken Maustaste, um den Globus zu drehen. Mit dem Mausrad zoomst du.
+Das Globussymbol bringt dich zurück zur Gesamtansicht. Mit „2D“ wechselst
+du zur flachen Karte. Beide Ansichten nutzen dieselben Ziele und
+Flugspuren. Prüfe Höhe und Gelände im Spiel.
+
+Solo mit Reisebegleitung testen
+
+1. Unter „Solo starten“ im Reiseführer ein Ziel für den Anflug wählen.
+   Im Logbuch und im HUD erscheint eine vorübergehende Reiseaufgabe.
+   Sie nennt den Himmelskörper und, falls vorhanden, einen nahe gelegenen
+   Quantum-Marker. Prüfe das Sprungziel im Spiel und fliege selbst.
+2. Mit verbundener Telemetrie folgt die Aufgabe deinem Sprung. Je nach
+   Spieldaten siehst du die verbleibende Zeit und Strecke. Wenn die
+   Ankunft unbestätigt ist, prüfe, ob du das richtige Ziel erreicht hast.
+3. Gib nach dem Sprung in Bodennähe /showlocation selbst im Spielchat ein.
+   Falls „Ort zuordnen“ erscheint, ordne zuerst die Position zu. Sobald
+   die App mit der neuen Messung den Anflug berechnen kann, verschwindet
+   die Reiseaufgabe. Das HUD zeigt dann Kurs und Entfernung zum Ziel.
+   Deine persönlichen Aufgaben bleiben erhalten.
+In Solo prüft die App unter Windows die Zwischenablage lokal auf XYZ-Text.
+Zurück auf der Startseite endet diese Prüfung. Private HUD-Links nicht teilen.
+
+6. Ausfall testen
+
+Die ersten fünf Spieler einschließlich Gründer werden feste Vertrauensrechner.
+Drei müssen automatisch bestätigen. Bitte zuerst verlässliche Leute aufnehmen.
+Oben auf „P2P“ klicken. Ein zweiter dieser Spieler muss „Kontakt-PC werden“ wählen und
+ebenfalls erreichbar sein. Kontrolliert vor dem Test auf allen PCs die Anzahl
+erreichbarer Kontakte. FleetCom ernennt eine Vertretung. Fällt FleetCom aus,
+kann sie nach 30 Sekunden übernehmen. Ohne Vertretung vorher absprechen,
+wer klickt. Nach einem Verbindungsabbruch kann der ursprüngliche FleetCom im
+selben Prozess zurückkehren. Ein Neustart erzeugt eine neue Identität.
+
+Wenn die Mehrheit fehlt oder eine Freigabe hängen bleibt, keine alten Befehle
+als aktuell behandeln. Im Zweifel eine neue Flotte gründen.
+
+Zum Beenden das WARLORD-Fenster schließen. Das beendet den zugehörigen
+Dienst und das HUD. Minimieren lässt den Einsatz weiterlaufen.
+Eventuelle temporäre Freigaben am Router anschließend entfernen.
+
+Der letzte eigene Einsatzname, die Struktur ohne Besatzung und der Port
+werden lokal gespeichert. „Plan übernehmen“ lädt den Plan zur Prüfung.
+Danach Adresse prüfen, eine neue Flotte gründen und neue Einladungen senden.
+Alte Befehle, Anmeldungen und Einladungen werden nicht wiederhergestellt.
+Über die Löschtaste beim letzten Plan kannst du diesen entfernen.
+
+Bei Problemen den Organisator privat kontaktieren. Keine Codes mitsenden.
+Inoffizielles, kostenloses Projekt ohne Unterstützung durch RSI oder CIG.
